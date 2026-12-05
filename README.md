@@ -17,6 +17,9 @@ ls
 
 **Output:**
 
+<img width="757" height="457" alt="image" src="https://github.com/user-attachments/assets/79809183-938f-4e29-83a4-5740ee1bf9d6" />
+
+
 ### 2. `pwd` Command
 
 The `pwd` command displays the location of the current working directory.
@@ -27,6 +30,9 @@ pwd
 ```
 
 **Output:**
+
+<img width="791" height="75" alt="image" src="https://github.com/user-attachments/assets/683e7f62-a1c1-48e5-9849-927fd384d49c" />
+
 
 ### 3. `mkdir` Command
 
@@ -39,6 +45,9 @@ mkdir <directory_name>
 
 **Output:**
 
+<img width="617" height="50" alt="image" src="https://github.com/user-attachments/assets/98b309d7-177d-43ba-8fe3-f486fb865e35" />
+
+
 ### 4. `rmdir` Command
 
 The `rmdir` command is used to delete a directory.
@@ -50,6 +59,9 @@ rmdir <directory_name>
 
 **Output:**
 
+<img width="395" height="55" alt="image" src="https://github.com/user-attachments/assets/27c7b464-9d5a-47fc-b8fc-4e4e8d782eb4" />
+
+
 ### 5. `cd` Command
 
 The `cd` command is used to change the current directory.
@@ -60,6 +72,9 @@ cd <directory_name>
 ```
 
 **Output:**
+
+<img width="482" height="97" alt="image" src="https://github.com/user-attachments/assets/a33840dd-0047-4c0c-88ff-aa603464ac73" />
+
 
 ### 6. `cat` Command
 
